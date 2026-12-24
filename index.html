@@ -199,10 +199,13 @@
   .small a { color: var(--ink); border-bottom: 1px solid var(--line); }
   .small a:hover { color: var(--accent); border-color: var(--accent); }
 
-  .also { margin-top: 96px; }
-  .also ul { list-style: none; }
-  .also li { color: var(--muted); padding: 6px 0; }
-  .also li strong { color: var(--ink); font-weight: 500; }
+  .photo { margin-top: 28px; }
+  .photo img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); }
+  .photo figcaption { font-family: var(--mono); font-size: 0.74rem; color: var(--muted); margin-top: 10px; letter-spacing: 0.04em; }
+
+  .about { margin-top: 96px; }
+  .about .main { font-size: 1.1rem; line-height: 1.6; }
+  .about .fun { color: var(--muted); margin-top: 14px; line-height: 1.6; }
 
   footer {
     max-width: 600px;
@@ -249,6 +252,10 @@
   <p class="label">Breaking Models</p>
   <h2 id="bm-title">A free weekly AI security meetup at Hacker Dojo, Santa Clara.</h2>
   <p class="body">Talks and live demos on how AI systems get attacked: prompt injection, poisoned data, embeddings, agents. And how to defend them.</p>
+  <figure class="photo">
+    <img src="breaking-models.jpg" alt="Arshi presenting to a full room at a Breaking Models session at Hacker Dojo" width="1102" height="820" loading="lazy" decoding="async" />
+    <figcaption>A Breaking Models session at Hacker Dojo</figcaption>
+  </figure>
   <ul class="links">
     <li><a href="https://luma.com/breaking-models" rel="noopener" target="_blank"><span class="what">Upcoming sessions</span><span class="where">luma.com/breaking-models ↗</span></a></li>
     <li><a href="https://www.youtube.com/@Breaking-Models" rel="noopener" target="_blank"><span class="what">Talks on YouTube</span><span class="where">@Breaking-Models ↗</span></a></li>
@@ -257,12 +264,11 @@
   <p class="small">Want to give a talk? <a href="mailto:aisecurityinbay@proton.me">aisecurityinbay@proton.me</a></p>
 </section>
 
-<section class="also" aria-label="Background">
-  <p class="label">Also</p>
-  <ul>
-    <li><strong>Co-Lead, LLM09: Vector and Embedding Weaknesses</strong><br />OWASP Top 10 for LLM Applications, 2026</li>
-    <li><strong>MS in Information Security</strong><br />Carnegie Mellon University</li>
-  </ul>
+<section class="about" aria-labelledby="about-title">
+  <p class="label" id="about-title">A little about me</p>
+  <p class="main">I run Breaking Models, co-lead an entry in the OWASP Top 10 for LLMs, and did my MS in Information Security at Carnegie Mellon.</p>
+  <p class="fun">When I'm not breaking models, I'm probably playing chess, hiking a mountain, out on a long drive with Punjabi hip hop on, or catching up on Bollywood gossip.</p>
+  <p class="small">Say hi on <a href="https://www.linkedin.com/in/arshichadha/" rel="me noopener" target="_blank">LinkedIn</a>.</p>
 </section>
 
 <footer>
