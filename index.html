@@ -34,7 +34,8 @@
     "https://github.com/arshi016",
     "https://www.linkedin.com/in/arshichadha/",
     "https://www.youtube.com/@Breaking-Models",
-    "https://luma.com/breaking-models"
+    "https://luma.com/breaking-models",
+    "https://www.meetup.com/bay-area-ai-security-research/"
   ]
 }
 </script>
@@ -173,6 +174,15 @@
 
   .bm p.body { color: var(--muted); margin-top: 16px; }
 
+  .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+  .brand .label { margin-bottom: 0; }
+  .brand img {
+    width: 44px; height: 44px; flex: none;
+    border-radius: 11px;
+    border: 1px solid var(--line);
+    box-shadow: 0 0 24px rgba(255, 69, 58, 0.18);
+  }
+
   .links { list-style: none; margin-top: 36px; border-top: 1px solid var(--line); }
   .links a {
     display: flex;
@@ -194,6 +204,22 @@
   }
   .links a:hover, .links a:focus-visible { color: var(--accent); padding-left: 8px; }
   .links a:hover .where, .links a:focus-visible .where { color: var(--accent); }
+
+  /* a row with two places to go */
+  .links .two {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    padding: 18px 2px;
+    border-bottom: 1px solid var(--line);
+  }
+  .links .two .where { display: flex; gap: 18px; justify-content: flex-end; flex-wrap: wrap; }
+  .links .two .where a {
+    display: inline; padding: 0; border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .links .two .where a:hover, .links .two .where a:focus-visible { color: var(--accent); border-color: var(--accent); padding-left: 0; }
 
   .small { color: var(--muted); font-size: 0.92rem; margin-top: 22px; }
   .small a { color: var(--ink); border-bottom: 1px solid var(--line); }
@@ -225,8 +251,9 @@
   footer a:hover { color: var(--accent); }
 
   @media (max-width: 520px) {
-    .links a { flex-direction: column; gap: 2px; }
+    .links a, .links .two { flex-direction: column; gap: 2px; }
     .links .where { text-align: left; }
+    .links .two .where { justify-content: flex-start; }
     .role { letter-spacing: 0.22em; }
   }
 
@@ -249,26 +276,34 @@
 </header>
 
 <section class="bm" aria-labelledby="bm-title">
-  <p class="label">Breaking Models</p>
+  <div class="brand">
+    <img src="bm-logo.png" alt="Breaking Models logo: a cracked red siren with a neural network inside" width="44" height="44" />
+    <p class="label">Breaking Models</p>
+  </div>
   <h2 id="bm-title">A free weekly AI security meetup at Hacker Dojo, Santa Clara.</h2>
   <p class="body">Talks and live demos on how AI systems get attacked: prompt injection, poisoned data, embeddings, agents. And how to defend them.</p>
   <figure class="photo">
-    <img src="breaking-models.jpg" alt="Arshi presenting to a full room at a Breaking Models session at Hacker Dojo" width="1102" height="820" loading="lazy" decoding="async" />
+    <img src="breaking-models.jpg" alt="Arshi presenting to a full room at a Breaking Models session at Hacker Dojo" width="1920" height="1429" loading="lazy" decoding="async" />
     <figcaption>A Breaking Models session at Hacker Dojo</figcaption>
   </figure>
   <ul class="links">
-    <li><a href="https://luma.com/breaking-models" rel="noopener" target="_blank"><span class="what">Upcoming sessions</span><span class="where">luma.com/breaking-models ↗</span></a></li>
-    <li><a href="https://www.youtube.com/@Breaking-Models" rel="noopener" target="_blank"><span class="what">Talks on YouTube</span><span class="where">@Breaking-Models ↗</span></a></li>
+    <li class="two"><span class="what">Upcoming sessions</span><span class="where"><a href="https://luma.com/breaking-models" rel="noopener" target="_blank">Luma ↗</a><a href="https://www.meetup.com/bay-area-ai-security-research/" rel="noopener" target="_blank">Meetup ↗</a></span></li>
+    <li><a href="https://www.youtube.com/@Breaking-Models" rel="noopener" target="_blank"><span class="what">Missed a talk? Watch on YouTube</span><span class="where">@Breaking-Models ↗</span></a></li>
     <li><a href="https://github.com/arshi016/breaking-models" rel="noopener" target="_blank"><span class="what">Demos and labs</span><span class="where">github.com/arshi016/breaking-models ↗</span></a></li>
+    <li><a href="https://forms.gle/X15LUNRwrcwPBzc7A" rel="noopener" target="_blank"><span class="what">Open for a coffee chat?</span><span class="where">3 quick questions ↗</span></a></li>
+    <li><a href="https://www.linkedin.com/in/arshichadha/" rel="me noopener" target="_blank"><span class="what">Say hi on LinkedIn</span><span class="where">in/arshichadha ↗</span></a></li>
+    <li><a href="mailto:aisecurityinbay@proton.me"><span class="what">Want to give a talk?</span><span class="where">aisecurityinbay@proton.me</span></a></li>
   </ul>
-  <p class="small">Want to give a talk? <a href="mailto:aisecurityinbay@proton.me">aisecurityinbay@proton.me</a></p>
 </section>
 
 <section class="about" aria-labelledby="about-title">
   <p class="label" id="about-title">A little about me</p>
   <p class="main">I run Breaking Models, co-lead an entry in the OWASP Top 10 for LLMs, and did my MS in Information Security at Carnegie Mellon.</p>
   <p class="fun">When I'm not breaking models, I'm probably playing chess, hiking a mountain, out on a long drive with Punjabi hip hop on, or catching up on Bollywood gossip.</p>
-  <p class="small">Say hi on <a href="https://www.linkedin.com/in/arshichadha/" rel="me noopener" target="_blank">LinkedIn</a>.</p>
+  <figure class="photo">
+    <img src="chess.jpg" alt="Arshi thinking over a game of chess at an outdoor table in a park" width="1280" height="942" loading="lazy" decoding="async" />
+    <figcaption>Mid-game, in the park</figcaption>
+  </figure>
 </section>
 
 <footer>
